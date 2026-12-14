@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack's Recipe Collection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<script src="script.js"></script>   
+<body>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-title">Recipes</div>
+    <a href="#" class="active" data-section="favourites"><span class="icon">⭐</span> Favourites <span class="count">5</span></a>
+    <a href="#" data-section="breakfast"><span class="icon">🌅</span> Breakfast <span class="count">5</span></a>
+    <a href="#" data-section="lunch"><span class="icon">☀️</span> Lunch <span class="count">5</span></a>
+    <a href="#" data-section="dinner"><span class="icon">🌙</span> Dinner <span class="count">5</span></a>
+  </aside>
+
+  <div class="page-wrap">
+    <div class="progress-bar" id="progressBar"></div>
+
+    <div class="hero">
+      <div class="hero-content">
+        <h1>Jack's Recipe Collection</h1>
+        <p>Simple, fresh, and delicious meals. Click ingredients to check them off as you cook.</p>
+        <div class="search-wrap">
+          <input type="text" id="searchInput" placeholder="Search recipes or ingredients..." />
+          <span class="search-hint">press Enter ↵</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav"></nav>
+
+    <main class="main" id="main">
+      <div class="no-results" id="noResults">No recipes match your search.</div>
+
+      <!-- ═══ FAVOURITES ═══ -->
+      <div class="section active" id="sec-favourites">
+
+        <article id="f1" class="card" data-servings="2">
+          <div class="num-badge">1</div>
+          <div class="card-img"><span class="tag">25 min total</span><img class="food-art" data-dish="pasta" alt="Lemon Ricotta Pasta" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Lemon Ricotta Pasta with Zucchini &amp; Basil</h2><button class="btn-print" data-recipe="f1">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 15m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="250">250</span> g pasta (penne/fusilli)</li><li><span class="qty" data-base="1">1</span> tbsp olive oil</li><li><span class="qty" data-base="2">2</span> medium zucchinis, sliced</li><li><span class="qty" data-base="0.75">3/4</span> cup ricotta cheese</li><li><span class="qty" data-base="0.33">1/3</span> cup grated Parmesan</li><li>Zest &amp; juice of <span class="qty" data-base="1">1</span> lemon</li><li>Handful of fresh basil</li><li>Salt &amp; black pepper</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Boil pasta in salted water. Save ½ cup pasta water.</li><li>Heat olive oil, cook zucchini 5–7 min until golden.</li><li>Mix ricotta, Parmesan, lemon zest, juice, salt, pepper.</li><li>Toss hot pasta with zucchini, ricotta mix, splashes of pasta water.</li><li>Top with torn basil. Serve immediately.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="f2" class="card" data-servings="4">
+          <div class="num-badge">2</div>
+          <div class="card-img"><span class="tag">Crowd pleaser</span><img class="food-art" data-dish="chicken" alt="Crispy BBQ Chicken" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Two-Ingredient Crispy Oven BBQ Chicken</h2><button class="btn-print" data-recipe="f2">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 5m prep</span><span>🔥 45m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="1">1</span> kg bone-in chicken thighs/drumsticks</li><li><span class="qty" data-base="1">1</span> cup BBQ sauce</li><li>Optional: salt, pepper, olive oil</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Preheat oven to 200°C. Line a tray with foil.</li><li>Pat chicken dry, place skin-side down.</li><li>Bake 25 min to render fat.</li><li>Flip, brush with BBQ sauce, bake 15 min.</li><li>Brush again, bake 5 min until sticky &amp; caramelised.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="f3" class="card" data-servings="2">
+          <div class="num-badge">3</div>
+          <div class="card-img"><span class="tag">High protein</span><img class="food-art" data-dish="salmon" alt="Panko Crusted Salmon" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Panko Crusted Salmon with Garlic &amp; Herbs</h2><button class="btn-print" data-recipe="f3">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 12m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> salmon fillets</li><li><span class="qty" data-base="0.5">1/2</span> cup panko breadcrumbs</li><li><span class="qty" data-base="2">2</span> tbsp fresh parsley, chopped</li><li><span class="qty" data-base="1">1</span> clove garlic, minced</li><li><span class="qty" data-base="1">1</span> tbsp olive oil or melted butter</li><li><span class="qty" data-base="1">1</span> tbsp Dijon mustard</li><li>Salt, pepper, lemon wedges</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Preheat oven to 200°C. Place fillets skin-side down.</li><li>Season, spread thin layer of Dijon over top.</li><li>Mix panko, parsley, garlic, oil.</li><li>Press mixture firmly onto salmon.</li><li>Bake 12–15 min until golden and flaking.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="f4" class="card" data-servings="4">
+          <div class="num-badge">4</div>
+          <div class="card-img"><span class="tag">No-cook fresh</span><img class="food-art" data-dish="salad" alt="Watermelon Feta Salad" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Watermelon Feta Salad</h2><button class="btn-print" data-recipe="f4">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 0m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="4">4</span> cups seedless watermelon, cubed</li><li><span class="qty" data-base="150">150</span> g feta, crumbled</li><li><span class="qty" data-base="0.5">1/2</span> small red onion, thinly sliced</li><li>Handful of fresh mint, torn</li><li><span class="qty" data-base="2">2</span> tbsp extra virgin olive oil</li><li><span class="qty" data-base="1">1</span> tbsp fresh lime juice</li><li>Pinch of sea salt &amp; black pepper</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Place watermelon, red onion, mint in a large bowl.</li><li>Whisk olive oil, lime juice, salt, pepper.</li><li>Drizzle dressing over, toss lightly.</li><li>Scatter crumbled feta on top just before serving.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="f5" class="card" data-servings="1">
+          <div class="num-badge">5</div>
+          <div class="card-img"><span class="tag">10-min lunch</span><img class="food-art" data-dish="sandwich" alt="Greek Feta Sandwich" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Greek Feta &amp; Tomato Sandwich</h2><button class="btn-print" data-recipe="f5">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 5m prep</span><span>🔥 5m cook</span><span>🍽 <strong class="serving-count">1</strong> serving</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> thick slices sourdough/ciabatta</li><li><span class="qty" data-base="80">80</span> g feta, sliced or mashed</li><li><span class="qty" data-base="1">1</span> large ripe tomato, thickly sliced</li><li><span class="qty" data-base="4">4</span>–5 cucumber slices</li><li><span class="qty" data-base="1">1</span> tbsp olive oil</li><li><span class="qty" data-base="0.5">1/2</span> tsp dried oregano</li><li>Freshly cracked black pepper</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Toast sourdough until golden and crisp.</li><li>Drizzle both slices with olive oil.</li><li>Layer feta, tomato, cucumber on bottom slice.</li><li>Sprinkle oregano &amp; pepper. Top with second slice.</li></ol></div></div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ═══ BREAKFAST ═══ -->
+      <div class="section" id="sec-breakfast">
+
+        <article id="b1" class="card" data-servings="4">
+          <div class="num-badge">1</div>
+          <div class="card-img"><span class="tag">Weekend classic</span><img class="food-art" data-dish="pancakes" alt="Fluffy Pancakes" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Fluffy Pancakes with Berry Compote</h2><button class="btn-print" data-recipe="b1">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 15m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="250">250</span> g plain flour</li><li><span class="qty" data-base="2">2</span> eggs</li><li><span class="qty" data-base="250">250</span> ml milk</li><li><span class="qty" data-base="1">1</span> tbsp sugar</li><li><span class="qty" data-base="1">1</span> tsp baking powder</li><li><span class="qty" data-base="1">1</span> tbsp butter, melted</li><li><span class="qty" data-base="200">200</span> g mixed berries</li><li>Maple syrup to serve</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Whisk flour, eggs, milk, sugar, baking powder, melted butter until smooth.</li><li>Rest batter 5 minutes.</li><li>Cook pancakes on a hot greased pan, 2 min per side.</li><li>Simmer berries with a splash of sugar for 5 min to make compote.</li><li>Stack pancakes, top with compote and maple syrup.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="b2" class="card" data-servings="2">
+          <div class="num-badge">2</div>
+          <div class="card-img"><span class="tag">15-min quick</span><img class="food-art" data-dish="avocado" alt="Avocado Toast with Poached Egg" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Avocado Toast with Poached Egg</h2><button class="btn-print" data-recipe="b2">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 5m prep</span><span>🔥 10m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> thick slices sourdough bread</li><li><span class="qty" data-base="1">1</span> ripe avocado, mashed</li><li><span class="qty" data-base="2">2</span> eggs</li><li><span class="qty" data-base="1">1</span> tbsp white vinegar</li><li>Chilli flakes, salt, pepper</li><li>Fresh microgreens (optional)</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Toast sourdough until golden.</li><li>Mash avocado with salt, pepper, and a squeeze of lemon. Spread on toast.</li><li>Bring water to a gentle simmer with vinegar. Swirl and slide in eggs. Poach 3 min.</li><li>Top avocado toast with poached eggs, chilli flakes, and microgreens.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="b3" class="card" data-servings="2">
+          <div class="num-badge">3</div>
+          <div class="card-img"><span class="tag">No-cook</span><img class="food-art" data-dish="parfait" alt="Greek Yogurt Parfait" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Greek Yogurt Parfait with Granola &amp; Honey</h2><button class="btn-print" data-recipe="b3">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 5m prep</span><span>🔥 0m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="400">400</span> g Greek yogurt</li><li><span class="qty" data-base="100">100</span> g granola</li><li><span class="qty" data-base="150">150</span> g mixed berries</li><li><span class="qty" data-base="2">2</span> tbsp honey</li><li><span class="qty" data-base="1">1</span> tbsp chia seeds</li><li>Drizzle of maple syrup</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Spoon a layer of Greek yogurt into two glasses.</li><li>Add a layer of granola and berries.</li><li>Repeat layers, finishing with yogurt on top.</li><li>Drizzle with honey and scatter chia seeds.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="b4" class="card" data-servings="3">
+          <div class="num-badge">4</div>
+          <div class="card-img"><span class="tag">One-pan</span><img class="food-art" data-dish="shakshuka" alt="Shakshuka" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Shakshuka – Eggs in Spicy Tomato Sauce</h2><button class="btn-print" data-recipe="b4">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 20m cook</span><span>🍽 <strong class="serving-count">3</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="1">1</span> large onion, diced</li><li><span class="qty" data-base="1">1</span> red bell pepper, sliced</li><li><span class="qty" data-base="2">2</span> cloves garlic, minced</li><li><span class="qty" data-base="400">400</span> g tinned tomatoes</li><li><span class="qty" data-base="1">1</span> tsp smoked paprika</li><li><span class="qty" data-base="1">1</span> tsp cumin</li><li><span class="qty" data-base="4">4</span> eggs</li><li>Fresh coriander, feta to serve</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Sauté onion and pepper in olive oil until soft, 5 min.</li><li>Add garlic, paprika, cumin. Cook 1 min.</li><li>Pour in tomatoes. Simmer 10 min until thickened.</li><li>Make wells, crack in eggs. Cover and cook 5–7 min until whites set.</li><li>Top with coriander and crumbled feta. Serve with bread.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="b5" class="card" data-servings="4">
+          <div class="num-badge">5</div>
+          <div class="card-img"><span class="tag">Healthy</span><img class="food-art" data-dish="oatpancakes" alt="Banana Oat Pancakes" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>2-Ingredient Banana Oat Pancakes</h2><button class="btn-print" data-recipe="b5">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 5m prep</span><span>🔥 10m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> ripe bananas, mashed</li><li><span class="qty" data-base="100">100</span> g rolled oats</li><li><span class="qty" data-base="2">2</span> eggs</li><li>Pinch of cinnamon</li><li>Butter or oil for pan</li><li>Maple syrup or sliced banana to top</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Mash bananas in a bowl. Stir in oats, eggs, and cinnamon.</li><li>Let batter rest 5 minutes.</li><li>Spoon small pancakes onto a hot greased pan. Cook 2–3 min per side.</li><li>Stack and top with butter, syrup, or extra banana slices.</li></ol></div></div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ═══ LUNCH ═══ -->
+      <div class="section" id="sec-lunch">
+
+        <article id="l1" class="card" data-servings="2">
+          <div class="num-badge">1</div>
+          <div class="card-img"><span class="tag">10-min quick</span><img class="food-art" data-dish="panini" alt="Caprese Panini" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Grilled Caprese Panini</h2><button class="btn-print" data-recipe="l1">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 5m prep</span><span>🔥 5m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> slices ciabatta or sourdough</li><li><span class="qty" data-base="100">100</span> g mozzarella, sliced</li><li><span class="qty" data-base="2">2</span> ripe tomatoes, sliced</li><li>Handful of fresh basil</li><li><span class="qty" data-base="1">1</span> tbsp balsamic glaze</li><li><span class="qty" data-base="1">1</span> tbsp olive oil</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Brush bread with olive oil.</li><li>Layer mozzarella, tomato, and basil between slices.</li><li>Grill in a panini press or skillet, 3–4 min per side until golden.</li><li>Drizzle with balsamic glaze. Cut diagonally and serve.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="l2" class="card" data-servings="2">
+          <div class="num-badge">2</div>
+          <div class="card-img"><span class="tag">High protein</span><img class="food-art" data-dish="wrap" alt="Chicken Caesar Wrap" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Grilled Chicken Caesar Wrap</h2><button class="btn-print" data-recipe="l2">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 10m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> chicken breasts, sliced</li><li><span class="qty" data-base="2">2</span> large tortilla wraps</li><li>Handful of romaine lettuce</li><li><span class="qty" data-base="50">50</span> g parmesan, shaved</li><li><span class="qty" data-base="3">3</span> tbsp Caesar dressing</li><li><span class="qty" data-base="4">4</span> slices bacon, cooked &amp; crumbled</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Season and grill chicken slices until golden, 4–5 min.</li><li>Warm tortillas on a dry pan.</li><li>Spread Caesar dressing, add lettuce, chicken, parmesan, and bacon.</li><li>Roll tightly. Slice in half and serve.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="l3" class="card" data-servings="2">
+          <div class="num-badge">3</div>
+          <div class="card-img"><span class="tag">Comfort bowl</span><img class="food-art" data-dish="ramen" alt="Miso Ramen Bowl" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Miso Ramen Bowl with Soft Egg</h2><button class="btn-print" data-recipe="l3">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 15m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> portions ramen noodles</li><li><span class="qty" data-base="2">2</span> tbsp white miso paste</li><li><span class="qty" data-base="1">1</span> L chicken or veg stock</li><li><span class="qty" data-base="2">2</span> eggs</li><li><span class="qty" data-base="100">100</span> g sliced spring onions</li><li><span class="qty" data-base="1">1</span> tbsp soy sauce</li><li>Chilli oil, nori sheets to top</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Simmer stock. Whisk in miso and soy. Don't boil.</li><li>Poach eggs 6 min for soft yolks. Peel and halve.</li><li>Cook noodles per packet. Drain well.</li><li>Divide noodles into bowls. Ladle broth over.</li><li>Top with eggs, spring onions, nori, and chilli oil.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="l4" class="card" data-servings="4">
+          <div class="num-badge">4</div>
+          <div class="card-img"><span class="tag">Vegetarian</span><img class="food-art" data-dish="halloumi" alt="Grilled Halloumi Salad" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Grilled Halloumi &amp; Roasted Pepper Salad</h2><button class="btn-print" data-recipe="l4">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 12m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="200">200</span> g halloumi, thickly sliced</li><li><span class="qty" data-base="2">2</span> red bell peppers, roasted &amp; sliced</li><li><span class="qty" data-base="1">1</span> cucumber, diced</li><li>Handful of cherry tomatoes, halved</li><li><span class="qty" data-base="2">2</span> tbsp olive oil</li><li><span class="qty" data-base="1">1</span> tbsp red wine vinegar</li><li>Fresh mint leaves</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Grill halloumi slices until golden on both sides, 2 min each.</li><li>Combine cucumber, roasted peppers, and tomatoes in a bowl.</li><li>Whisk olive oil, vinegar, salt, and pepper. Dress the salad.</li><li>Top with warm halloumi and torn mint. Serve with pita.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="l5" class="card" data-servings="2">
+          <div class="num-badge">5</div>
+          <div class="card-img"><span class="tag">Thai-inspired</span><img class="food-art" data-dish="noodles" alt="Thai Peanut Noodle Bowl" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Thai Peanut Noodle Bowl</h2><button class="btn-print" data-recipe="l5">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 10m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="200">200</span> g rice vermicelli or udon</li><li><span class="qty" data-base="3">3</span> tbsp peanut butter</li><li><span class="qty" data-base="1">1</span> tbsp soy sauce</li><li><span class="qty" data-base="1">1</span> tbsp lime juice</li><li><span class="qty" data-base="1">1</span> tsp fish sauce (or extra soy)</li><li><span class="qty" data-base="100">100</span> g shredded carrot</li><li>Spring onions, crushed peanuts, chilli to top</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Cook noodles per packet. Rinse under cold water.</li><li>Whisk peanut butter, soy, lime, fish sauce, and 3 tbsp hot water.</li><li>Toss noodles with the peanut sauce.</li><li>Divide into bowls. Top with carrot, spring onions, peanuts, and chilli.</li></ol></div></div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ═══ DINNER ═══ -->
+      <div class="section" id="sec-dinner">
+
+        <article id="d1" class="card" data-servings="4">
+          <div class="num-badge">1</div>
+          <div class="card-img"><span class="tag">Creamy comfort</span><img class="food-art" data-dish="mushroom" alt="Creamy Garlic Mushroom Pasta" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Creamy Garlic Mushroom Pasta</h2><button class="btn-print" data-recipe="d1">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 20m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="400">400</span> g fettuccine</li><li><span class="qty" data-base="300">300</span> g mixed mushrooms, sliced</li><li><span class="qty" data-base="4">4</span> cloves garlic, sliced</li><li><span class="qty" data-base="200">200</span> ml cream</li><li><span class="qty" data-base="50">50</span> g parmesan, grated</li><li><span class="qty" data-base="2">2</span> tbsp butter</li><li>Fresh thyme, salt, pepper</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Boil pasta in salted water. Save ½ cup water.</li><li>Melt butter, sauté garlic 1 min, add mushrooms. Cook 5 min until golden.</li><li>Pour in cream, add parmesan and thyme. Simmer 3 min.</li><li>Toss hot pasta with sauce, loosening with pasta water.</li><li>Season and serve with extra parmesan.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="d2" class="card" data-servings="2">
+          <div class="num-badge">2</div>
+          <div class="card-img"><span class="tag">20-min wok</span><img class="food-art" data-dish="stirfry" alt="Beef and Broccoli Stir Fry" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Beef and Broccoli Stir Fry</h2><button class="btn-print" data-recipe="d2">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 10m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="300">300</span> g beef sirloin, sliced thin</li><li><span class="qty" data-base="200">200</span> g broccoli florets</li><li><span class="qty" data-base="2">2</span> cloves garlic, minced</li><li><span class="qty" data-base="3">3</span> tbsp soy sauce</li><li><span class="qty" data-base="1">1</span> tbsp cornflour</li><li><span class="qty" data-base="1">1</span> tbsp honey</li><li><span class="qty" data-base="1">1</span> tsp sesame oil</li><li>Cooked rice to serve</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Marinate beef in 1 tbsp soy + cornflour for 5 min.</li><li>Stir-fry beef on high heat 2 min. Remove.</li><li>Wok the broccoli 2 min. Add garlic, 30 sec.</li><li>Return beef. Add remaining soy, honey, sesame oil. Toss 1 min.</li><li>Serve over steamed rice.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="d3" class="card" data-servings="2">
+          <div class="num-badge">3</div>
+          <div class="card-img"><span class="tag">Light &amp; fresh</span><img class="food-art" data-dish="cod" alt="Baked Cod with Lemon Butter" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Baked Cod with Lemon Butter &amp; Asparagus</h2><button class="btn-print" data-recipe="d3">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 10m prep</span><span>🔥 15m cook</span><span>🍽 <strong class="serving-count">2</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="2">2</span> cod fillets (~150 g each)</li><li><span class="qty" data-base="200">200</span> g asparagus, trimmed</li><li><span class="qty" data-base="2">2</span> tbsp butter, melted</li><li>Zest &amp; juice of <span class="qty" data-base="1">1</span> lemon</li><li><span class="qty" data-base="1">1</span> clove garlic, minced</li><li>Fresh dill, salt, pepper</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Preheat oven to 190°C. Place cod and asparagus on a lined tray.</li><li>Whisk melted butter, lemon juice, zest, and garlic.</li><li>Drizzle over fish and asparagus. Season.</li><li>Bake 12–15 min until cod flakes easily.</li><li>Top with fresh dill. Serve with the pan juices.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="d4" class="card" data-servings="4">
+          <div class="num-badge">4</div>
+          <div class="card-img"><span class="tag">Family favourite</span><img class="food-art" data-dish="peppers" alt="Stuffed Bell Peppers" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Stuffed Bell Peppers with Rice &amp; Cheese</h2><button class="btn-print" data-recipe="d4">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 15m prep</span><span>🔥 35m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="4">4</span> large bell peppers</li><li><span class="qty" data-base="150">150</span> g cooked rice</li><li><span class="qty" data-base="100">100</span> g cooked minced beef</li><li><span class="qty" data-base="1">1</span> can (400 g) crushed tomatoes</li><li><span class="qty" data-base="100">100</span> g mozzarella, grated</li><li><span class="qty" data-base="1">1</span> onion, diced</li><li><span class="qty" data-base="1">1</span> tsp paprika, salt, pepper</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Preheat oven to 180°C. Halve peppers, remove seeds.</li><li>Sauté onion and beef. Mix with rice, tomatoes, paprika.</li><li>Fill peppers with the mixture. Top with mozzarella.</li><li>Place in a baking dish with ½ cup water. Cover with foil.</li><li>Bake 30 min. Remove foil, bake 5 min for golden cheese.</li></ol></div></div>
+          </div>
+        </article>
+
+        <article id="d5" class="card" data-servings="4">
+          <div class="num-badge">5</div>
+          <div class="card-img"><span class="tag">Spicy &amp; aromatic</span><img class="food-art" data-dish="tikka" alt="Chicken Tikka Masala" /></div>
+          <div class="card-body">
+            <div class="card-title-row"><h2>Chicken Tikka Masala</h2><button class="btn-print" data-recipe="d5">🖨 Print</button></div>
+            <div class="meta"><div class="meta-left"><span>⏱ 15m prep</span><span>🔥 30m cook</span><span>🍽 <strong class="serving-count">4</strong> servings</span></div><div class="scale-group"><span>Scale:</span><button class="scale-btn active" data-scale="1">1x</button><button class="scale-btn" data-scale="2">2x</button><button class="scale-btn" data-scale="3">3x</button></div></div>
+            <div class="grid"><div><h3>Ingredients</h3><ul class="ing-list"><li><span class="qty" data-base="600">600</span> g chicken thighs, cubed</li><li><span class="qty" data-base="200">200</span> g yogurt (for marinade)</li><li><span class="qty" data-base="1">1</span> tsp each: garam masala, turmeric, chilli powder</li><li><span class="qty" data-base="1">1</span> onion, diced</li><li><span class="qty" data-base="400">400</span> g tinned tomatoes</li><li><span class="qty" data-base="100">100</span> ml cream</li><li><span class="qty" data-base="1">1</span> tbsp tomato paste</li><li>Naan bread &amp; basmati rice to serve</li></ul></div><div><h3>Method</h3><ol class="steps"><li>Marinate chicken in yogurt + spices for 15 min (or overnight).</li><li>Grill or pan-sear chicken until charred. Set aside.</li><li>Sauté onion until golden. Add tomatoes and tomato paste. Simmer 10 min.</li><li>Blend sauce smooth. Return to pan, add chicken and cream.</li><li>Simmer 10 min. Serve over rice with naan.</li></ol></div></div>
+          </div>
+        </article>
+
+      </div>
+
+    </main>
+
+    <footer><p>© 2026 Jack's Recipe Collection. All rights reserved.</p></footer>
+  </div>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <div class="timer" aria-label="Kitchen Timer">
+    <span>⏲️</span>
+    <span class="timer-display" id="timerDisplay">10:00</span>
+    <button class="timer-preset" data-min="5">5m</button>
+    <button class="timer-preset" data-min="12">12m</button>
+    <button class="timer-preset" data-min="25">25m</button>
+    <button id="tBtn">Start</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>   
